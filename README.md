@@ -1,10 +1,12 @@
 # Mario Perales III
 
-I study mechanical engineering at **UT Austin** and work on robot learning, system identification, and sensing. I’m interested in how robots behave when the model they rely on gets something wrong.
+I study mechanical engineering at **UT Austin**. I’m interested in how robots behave when the model they rely on gets something wrong.
+
+At **Texas Humanoids**, I [contributed a C++ policy node](https://github.com/Texas-Humanoids/humanoid_ws/pull/23) that runs a learned humanoid policy in ROS 2. It takes 75 observation values, runs inference with ONNX Runtime, and publishes targets for 22 joints.
 
 ## [TwinLoop](https://github.com/Mohnclizzy/twinloop) · When a shorter path fails
 
-I built a PyBullet testbed to compare **1,024 motion plans across 64 simulated KUKA workcells**. A scoring rule rewarded short paths but couldn’t see joint limits. With 16 plans to choose from, it picked a feasible plan in just **1 of 64** cases. Random selection passed the same checks in **42 of 64**.
+I built a PyBullet testbed to compare **1,024 motion plans across 64 simulated KUKA workcells**. A scoring rule rewarded short paths but ignored joint limits. Given 16 choices per workcell, it picked a plan that passed the task checks in **1 of 64** cases. Random selection passed in **42 of 64**.
 
 [![Simulated KUKA arm and task success rates for the path-length critic, random selection and an oracle with access to simulator results.](plan-selection.png)](https://github.com/Mohnclizzy/twinloop/blob/main/docs/failure-case.md)
 
